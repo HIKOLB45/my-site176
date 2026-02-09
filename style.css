@@ -1,0 +1,163 @@
+:root {
+  --color-primary: #2a8cff;
+  --color-light-bg: #f9f9f9;
+  --color-light-text: #333;
+  --color-light-box-bg: #fff;
+  --color-light-shadow: rgba(42, 140, 255, 0.3);
+
+  --color-dark-bg: #121212;
+  --color-dark-text: #ddd;
+  --color-dark-box-bg: #222;
+  --color-dark-shadow: rgba(42, 140, 255, 0.8);
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--color-light-bg);
+  color: var(--color-light-text);
+  transition: background-color 0.5s, color 0.5s;
+}
+
+body.dark-theme {
+  background-color: var(--color-dark-bg);
+  color: var(--color-dark-text);
+}
+
+header {
+  background-color: var(--color-primary);
+  padding: 20px;
+  color: white;
+  text-align: center;
+  font-weight: 700;
+  font-size: 1.8rem;
+  box-shadow: 0 3px 8px var(--color-light-shadow);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+header h1 {
+  margin: 0;
+  flex: 1 1 auto;
+  text-align: center;
+}
+
+#theme-toggle {
+  background: white;
+  border: none;
+  color: var(--color-primary);
+  font-weight: 600;
+  border-radius: 6px;
+  padding: 8px 16px;
+  cursor: pointer;
+  flex: 0 0 auto;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+#theme-toggle:hover {
+  background-color: #e6f0ff;
+}
+
+body.dark-theme header {
+  box-shadow: 0 3px 8px var(--color-dark-shadow);
+}
+
+body.dark-theme #theme-toggle {
+  background: var(--color-primary);
+  color: white;
+}
+
+main {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 20px 60px;
+}
+
+#price-info {
+  background: var(--color-light-box-bg);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px var(--color-light-shadow);
+  text-align: center;
+  margin-bottom: 30px;
+  transition: background-color 0.5s, box-shadow 0.5s;
+}
+
+body.dark-theme #price-info {
+  background: var(--color-dark-box-bg);
+  box-shadow: 0 4px 14px var(--color-dark-shadow);
+}
+
+#price-info > div:first-child {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+#current-price {
+  font-size: 3rem;
+  font-weight: 900;
+  color: var(--color-primary);
+  margin-bottom: 8px;
+  transition: color 0.5s;
+}
+
+#price-status {
+  font-size: 1rem;
+  color: #666;
+  font-style: italic;
+  transition: color 0.5s;
+}
+
+body.dark-theme #price-status {
+  color: #aaa;
+}
+
+#chart-section {
+  background: var(--color-light-box-bg);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px var(--color-light-shadow);
+  margin-bottom: 30px;
+  transition: background-color 0.5s, box-shadow 0.5s;
+}
+
+body.dark-theme #chart-section {
+  background: var(--color-dark-box-bg);
+  box-shadow: 0 5px 20px var(--color-dark-shadow);
+}
+
+.info-box {
+  background: var(--color-light-box-bg);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px var(--color-light-shadow);
+  margin-bottom: 20px;
+  transition: background-color 0.5s, box-shadow 0.5s;
+}
+
+body.dark-theme .info-box {
+  background: var(--color-dark-box-bg);
+  box-shadow: 0 4px 14px var(--color-dark-shadow);
+}
+
+.info-box h2 {
+  margin-top: 0;
+  color: var(--color-primary);
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #777;
+  font-size: 0.9rem;
+  border-top: 1px solid #eee;
+  margin-top: 40px;
+  transition: color 0.5s;
+}
+
+body.dark-theme footer {
+  color: #bbb;
+}
