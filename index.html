@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Germany Metal Masine — Silver Exchange</title>
+<link rel="stylesheet" href="style.css" />
+<script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+<script src="script.js" defer></script>
+</head>
+<body>
+<header>
+  <h1>Germany Metal Masine — Silver Price (XAG/USD)</h1>
+  <button id="theme-toggle">Switch to Dark Theme</button>
+</header>
+
+<main>
+  <section id="price-info">
+    <div>Current Price:</div>
+    <div id="current-price">$--</div>
+    <div id="price-status">Loading data...</div>
+  </section>
+
+  <section id="chart-section">
+    <canvas id="price-chart"></canvas>
+  </section>
+
+  <section id="market-overview" class="info-box">
+    <h2>Market Overview</h2>
+    <ul>
+      <li>Open: <span id="open-price">—</span></li>
+      <li>High: <span id="high-price">—</span></li>
+      <li>Low: <span id="low-price">—</span></li>
+      <li>Volume: <span id="volume">—</span></li>
+    </ul>
+  </section>
+
+  <section id="trading-tips" class="info-box">
+    <h2>Trading Tips</h2>
+    <p>Stay calm, follow trends, diversify your portfolio.</p>
+  </section>
+</main>
+
+<footer>
+  &copy; 2026 Germany Metal Masine. All rights reserved.
+</footer>
+</body>
+</html>
